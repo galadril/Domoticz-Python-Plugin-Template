@@ -54,7 +54,7 @@ class BasePlugin:
         if not self.initialized:
             Domoticz.Error("Plugin not initialized yet")
             return
-        Domoticz.Log("Heartbeat called")
+        Domoticz.Debug("Heartbeat called")
 
 global _plugin
 _plugin = BasePlugin()
